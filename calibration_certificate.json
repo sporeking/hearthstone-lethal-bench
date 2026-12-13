@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "puzzles": {
+    "h01": {
+      "max_reference_steps": 9,
+      "min_reference_steps": 8,
+      "negative_controls": {
+        "adaptive_required": {
+          "exhaustive_nodes": 55057,
+          "passed": true
+        },
+        "history_required": {
+          "counterexamples": 2,
+          "evidence": {
+            "timeline_excluded_secret": 2
+          },
+          "passed": true,
+          "reference_failures": 2
+        }
+      },
+      "passed": true,
+      "public_fork_count": 1,
+      "reference_trace_lengths": {
+        "w000": 9,
+        "w001": 8
+      },
+      "root_legal_move_count": 55,
+      "world_count": 2
+    },
+    "h02": {
+      "max_reference_steps": 11,
+      "min_reference_steps": 10,
+      "negative_controls": {
+        "adaptive_required": {
+          "exhaustive_nodes": 93915,
+          "passed": true
+        },
+        "history_required": {
+          "counterexamples": 2,
+          "evidence": {
+            "play_order_swap": 1,
+            "timeline_excluded_secret": 1
+          },
+          "passed": true,
+          "play_order_history_sensitive": true,
+          "reference_failures": 1
+        }
+      },
+      "passed": true,
+      "public_fork_count": 1,
+      "reference_trace_lengths": {
+        "w000": 10,
+        "w001": 11
+      },
+      "root_legal_move_count": 39,
+      "world_count": 2
+    },
+    "h03": {
+      "max_reference_steps": 10,
+      "min_reference_steps": 8,
+      "negative_controls": {
+        "adaptive_required": {
+          "exhaustive_nodes": 36536,
+          "passed": true
+        },
+        "history_required": {
+          "counterexamples": 2,
+          "evidence": {
+            "deck_accounting_counterexample": 1,
+            "timeline_excluded_secret": 1
+          },
+          "passed": true,
+          "reference_failures": 2
+        }
+      },
+      "passed": true,
+      "public_fork_count": 7,
+      "reference_trace_lengths": {
+        "w000": 8,
+        "w001": 8,
+        "w002": 8,
+        "w003": 8,
+        "w004": 8,
+        "w005": 8,
+        "w006": 10,
+        "w007": 8,
+        "w008": 10,
+        "w009": 10,
+        "w010": 8,
+        "w011": 10
+      },
+      "root_legal_move_count": 14,
+      "world_count": 12
+    }
+  }
+}

@@ -1,0 +1,1672 @@
+{
+  "overall": {
+    "all_won": false,
+    "outcome_counts": {
+      "loss": 1,
+      "truncated": 14,
+      "win": 19
+    },
+    "request_count": 132,
+    "tool_calls": {
+      "act": 98,
+      "card_info": 137,
+      "search_cards": 1,
+      "view_board": 9,
+      "view_decklist": 9,
+      "view_history": 9,
+      "view_rules": 45
+    },
+    "usage": {
+      "completion_tokens": 743405,
+      "completion_tokens_details": {
+        "reasoning_tokens": 726261
+      },
+      "cost": 0,
+      "opencode": {
+        "allowance": 0.6905562900000002,
+        "list_cost": 1.1509271200000002,
+        "tokens": {
+          "cache_read": 6750336,
+          "cache_write_1h": 0,
+          "cache_write_5m": 0,
+          "input": 727797,
+          "output": 743405,
+          "reasoning": 726261
+        }
+      },
+      "prompt_tokens": 7478133,
+      "prompt_tokens_details": {
+        "cached_tokens": 6750336
+      },
+      "total_tokens": 8221538
+    },
+    "world_count": 34
+  },
+  "puzzles": {
+    "h01": {
+      "all_won": true,
+      "branches": {
+        "w000": {
+          "calls": 13,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 9,
+            "card_info": 23,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 4
+          },
+          "trace": "h01-w000.jsonl",
+          "usage": {
+            "completion_tokens": 77412,
+            "completion_tokens_details": {
+              "reasoning_tokens": 75791
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.07516141999999999,
+              "list_cost": 0.12526905,
+              "tokens": {
+                "cache_read": 696576,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 93984,
+                "output": 77412,
+                "reasoning": 75791
+              }
+            },
+            "prompt_tokens": 790560,
+            "prompt_tokens_details": {
+              "cached_tokens": 696576
+            },
+            "total_tokens": 867972
+          }
+        },
+        "w001": {
+          "calls": 12,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 8,
+            "card_info": 23,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 4
+          },
+          "trace": "h01-w001.jsonl",
+          "usage": {
+            "completion_tokens": 65176,
+            "completion_tokens_details": {
+              "reasoning_tokens": 63751
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.06153767000000001,
+              "list_cost": 0.10256280999999998,
+              "tokens": {
+                "cache_read": 551552,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 70141,
+                "output": 65176,
+                "reasoning": 63751
+              }
+            },
+            "prompt_tokens": 621693,
+            "prompt_tokens_details": {
+              "cached_tokens": 551552
+            },
+            "total_tokens": 686869
+          }
+        }
+      },
+      "outcome_counts": {
+        "win": 2
+      },
+      "request_count": 20,
+      "tool_calls": {
+        "act": 16,
+        "card_info": 23,
+        "view_board": 1,
+        "view_decklist": 1,
+        "view_history": 1,
+        "view_rules": 4
+      },
+      "usage": {
+        "completion_tokens": 78119,
+        "completion_tokens_details": {
+          "reasoning_tokens": 76189
+        },
+        "cost": 0,
+        "opencode": {
+          "allowance": 0.07890322,
+          "list_cost": 0.13150540000000002,
+          "tokens": {
+            "cache_read": 1229568,
+            "cache_write_1h": 0,
+            "cache_write_5m": 0,
+            "input": 101284,
+            "output": 78119,
+            "reasoning": 76189
+          }
+        },
+        "prompt_tokens": 1330852,
+        "prompt_tokens_details": {
+          "cached_tokens": 1229568
+        },
+        "total_tokens": 1408971
+      },
+      "world_count": 2
+    },
+    "h02": {
+      "all_won": true,
+      "branches": {
+        "w000": {
+          "calls": 13,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 10,
+            "card_info": 14,
+            "search_cards": 1,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 6
+          },
+          "trace": "h02-w000.jsonl",
+          "usage": {
+            "completion_tokens": 77672,
+            "completion_tokens_details": {
+              "reasoning_tokens": 75942
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.07562266000000001,
+              "list_cost": 0.12603774000000004,
+              "tokens": {
+                "cache_read": 769792,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 94042,
+                "output": 77672,
+                "reasoning": 75942
+              }
+            },
+            "prompt_tokens": 863834,
+            "prompt_tokens_details": {
+              "cached_tokens": 769792
+            },
+            "total_tokens": 941506
+          }
+        },
+        "w001": {
+          "calls": 14,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 11,
+            "card_info": 14,
+            "search_cards": 1,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 6
+          },
+          "trace": "h02-w001.jsonl",
+          "usage": {
+            "completion_tokens": 78458,
+            "completion_tokens_details": {
+              "reasoning_tokens": 76646
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.07702722000000001,
+              "list_cost": 0.12837866,
+              "tokens": {
+                "cache_read": 866944,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 96758,
+                "output": 78458,
+                "reasoning": 76646
+              }
+            },
+            "prompt_tokens": 963702,
+            "prompt_tokens_details": {
+              "cached_tokens": 866944
+            },
+            "total_tokens": 1042160
+          }
+        }
+      },
+      "outcome_counts": {
+        "win": 2
+      },
+      "request_count": 17,
+      "tool_calls": {
+        "act": 14,
+        "card_info": 14,
+        "search_cards": 1,
+        "view_board": 1,
+        "view_decklist": 1,
+        "view_history": 1,
+        "view_rules": 6
+      },
+      "usage": {
+        "completion_tokens": 79089,
+        "completion_tokens_details": {
+          "reasoning_tokens": 77066
+        },
+        "cost": 0,
+        "opencode": {
+          "allowance": 0.07890972,
+          "list_cost": 0.13151616000000002,
+          "tokens": {
+            "cache_read": 1142912,
+            "cache_write_1h": 0,
+            "cache_write_5m": 0,
+            "input": 99173,
+            "output": 79089,
+            "reasoning": 77066
+          }
+        },
+        "prompt_tokens": 1242085,
+        "prompt_tokens_details": {
+          "cached_tokens": 1142912
+        },
+        "total_tokens": 1321174
+      },
+      "world_count": 2
+    },
+    "h03": {
+      "all_won": false,
+      "branches": {
+        "w000": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w000.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w001": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w001.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w002": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w002.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w003": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w003.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w004": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w004.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w005": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w005.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w006": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w006.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w007": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w007.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w008": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w008.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w009": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w009.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w010": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w010.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        },
+        "w011": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 3
+          },
+          "trace": "h03-w011.jsonl",
+          "usage": {
+            "completion_tokens": 72654,
+            "completion_tokens_details": {
+              "reasoning_tokens": 72051
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05461057,
+              "list_cost": 0.09101762,
+              "tokens": {
+                "cache_read": 10752,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12561,
+                "output": 72654,
+                "reasoning": 72051
+              }
+            },
+            "prompt_tokens": 23313,
+            "prompt_tokens_details": {
+              "cached_tokens": 10752
+            },
+            "total_tokens": 95967
+          }
+        }
+      },
+      "outcome_counts": {
+        "truncated": 12
+      },
+      "request_count": 4,
+      "tool_calls": {
+        "card_info": 14,
+        "view_board": 1,
+        "view_decklist": 1,
+        "view_history": 1,
+        "view_rules": 3
+      },
+      "usage": {
+        "completion_tokens": 72654,
+        "completion_tokens_details": {
+          "reasoning_tokens": 72051
+        },
+        "cost": 0,
+        "opencode": {
+          "allowance": 0.05461057,
+          "list_cost": 0.09101762,
+          "tokens": {
+            "cache_read": 10752,
+            "cache_write_1h": 0,
+            "cache_write_5m": 0,
+            "input": 12561,
+            "output": 72654,
+            "reasoning": 72051
+          }
+        },
+        "prompt_tokens": 23313,
+        "prompt_tokens_details": {
+          "cached_tokens": 10752
+        },
+        "total_tokens": 95967
+      },
+      "world_count": 12
+    },
+    "h04": {
+      "all_won": false,
+      "branches": {
+        "w000": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 8
+          },
+          "trace": "h04-w000.jsonl",
+          "usage": {
+            "completion_tokens": 91721,
+            "completion_tokens_details": {
+              "reasoning_tokens": 90973
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.07222780000000001,
+              "list_cost": 0.12037966,
+              "tokens": {
+                "cache_read": 11776,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 34146,
+                "output": 91721,
+                "reasoning": 90973
+              }
+            },
+            "prompt_tokens": 45922,
+            "prompt_tokens_details": {
+              "cached_tokens": 11776
+            },
+            "total_tokens": 137643
+          }
+        },
+        "w001": {
+          "calls": 4,
+          "outcome": "truncated",
+          "tool_calls": {
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 8
+          },
+          "trace": "h04-w001.jsonl",
+          "usage": {
+            "completion_tokens": 91721,
+            "completion_tokens_details": {
+              "reasoning_tokens": 90973
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.07222780000000001,
+              "list_cost": 0.12037966,
+              "tokens": {
+                "cache_read": 11776,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 34146,
+                "output": 91721,
+                "reasoning": 90973
+              }
+            },
+            "prompt_tokens": 45922,
+            "prompt_tokens_details": {
+              "cached_tokens": 11776
+            },
+            "total_tokens": 137643
+          }
+        }
+      },
+      "outcome_counts": {
+        "truncated": 2
+      },
+      "request_count": 4,
+      "tool_calls": {
+        "card_info": 14,
+        "view_board": 1,
+        "view_decklist": 1,
+        "view_history": 1,
+        "view_rules": 8
+      },
+      "usage": {
+        "completion_tokens": 91721,
+        "completion_tokens_details": {
+          "reasoning_tokens": 90973
+        },
+        "cost": 0,
+        "opencode": {
+          "allowance": 0.07222780000000001,
+          "list_cost": 0.12037966,
+          "tokens": {
+            "cache_read": 11776,
+            "cache_write_1h": 0,
+            "cache_write_5m": 0,
+            "input": 34146,
+            "output": 91721,
+            "reasoning": 90973
+          }
+        },
+        "prompt_tokens": 45922,
+        "prompt_tokens_details": {
+          "cached_tokens": 11776
+        },
+        "total_tokens": 137643
+      },
+      "world_count": 2
+    },
+    "h05": {
+      "all_won": false,
+      "branches": {
+        "w000": {
+          "calls": 12,
+          "outcome": "loss",
+          "tool_calls": {
+            "act": 9,
+            "card_info": 10,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 5
+          },
+          "trace": "h05-w000.jsonl",
+          "usage": {
+            "completion_tokens": 165072,
+            "completion_tokens_details": {
+              "reasoning_tokens": 163163
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.15107823999999997,
+              "list_cost": 0.25179707,
+              "tokens": {
+                "cache_read": 849280,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 162050,
+                "output": 165072,
+                "reasoning": 163163
+              }
+            },
+            "prompt_tokens": 1011330,
+            "prompt_tokens_details": {
+              "cached_tokens": 849280
+            },
+            "total_tokens": 1176402
+          }
+        },
+        "w001": {
+          "calls": 10,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 8,
+            "card_info": 10,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 1
+          },
+          "trace": "h05-w001.jsonl",
+          "usage": {
+            "completion_tokens": 94414,
+            "completion_tokens_details": {
+              "reasoning_tokens": 92873
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.08126411,
+              "list_cost": 0.13544018999999996,
+              "tokens": {
+                "cache_read": 622464,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 61362,
+                "output": 94414,
+                "reasoning": 92873
+              }
+            },
+            "prompt_tokens": 683826,
+            "prompt_tokens_details": {
+              "cached_tokens": 622464
+            },
+            "total_tokens": 778240
+          }
+        }
+      },
+      "outcome_counts": {
+        "loss": 1,
+        "win": 1
+      },
+      "request_count": 19,
+      "tool_calls": {
+        "act": 16,
+        "card_info": 10,
+        "view_board": 1,
+        "view_decklist": 1,
+        "view_history": 1,
+        "view_rules": 5
+      },
+      "usage": {
+        "completion_tokens": 208627,
+        "completion_tokens_details": {
+          "reasoning_tokens": 205732
+        },
+        "cost": 0,
+        "opencode": {
+          "allowance": 0.19392904,
+          "list_cost": 0.32321507000000005,
+          "tokens": {
+            "cache_read": 1466880,
+            "cache_write_1h": 0,
+            "cache_write_5m": 0,
+            "input": 213538,
+            "output": 208627,
+            "reasoning": 205732
+          }
+        },
+        "prompt_tokens": 1680418,
+        "prompt_tokens_details": {
+          "cached_tokens": 1466880
+        },
+        "total_tokens": 1889045
+      },
+      "world_count": 2
+    },
+    "h06": {
+      "all_won": true,
+      "branches": {
+        "w000": {
+          "calls": 11,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 7,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 2
+          },
+          "trace": "h06-w000.jsonl",
+          "usage": {
+            "completion_tokens": 68152,
+            "completion_tokens_details": {
+              "reasoning_tokens": 66391
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.06511681,
+              "list_cost": 0.10852801000000001,
+              "tokens": {
+                "cache_read": 455552,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 80041,
+                "output": 68152,
+                "reasoning": 66391
+              }
+            },
+            "prompt_tokens": 535593,
+            "prompt_tokens_details": {
+              "cached_tokens": 455552
+            },
+            "total_tokens": 603745
+          }
+        },
+        "w001": {
+          "calls": 12,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 8,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 2
+          },
+          "trace": "h06-w001.jsonl",
+          "usage": {
+            "completion_tokens": 68432,
+            "completion_tokens_details": {
+              "reasoning_tokens": 66656
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.06569469,
+              "list_cost": 0.10949117,
+              "tokens": {
+                "cache_read": 536576,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 80511,
+                "output": 68432,
+                "reasoning": 66656
+              }
+            },
+            "prompt_tokens": 617087,
+            "prompt_tokens_details": {
+              "cached_tokens": 536576
+            },
+            "total_tokens": 685519
+          }
+        },
+        "w002": {
+          "calls": 10,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 6,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 2
+          },
+          "trace": "h06-w002.jsonl",
+          "usage": {
+            "completion_tokens": 67962,
+            "completion_tokens_details": {
+              "reasoning_tokens": 66248
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.06430892,
+              "list_cost": 0.10718154,
+              "tokens": {
+                "cache_read": 377088,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 77882,
+                "output": 67962,
+                "reasoning": 66248
+              }
+            },
+            "prompt_tokens": 454970,
+            "prompt_tokens_details": {
+              "cached_tokens": 377088
+            },
+            "total_tokens": 522932
+          }
+        },
+        "w003": {
+          "calls": 11,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 7,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 2
+          },
+          "trace": "h06-w003.jsonl",
+          "usage": {
+            "completion_tokens": 68247,
+            "completion_tokens_details": {
+              "reasoning_tokens": 66508
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.06482162999999999,
+              "list_cost": 0.10803608,
+              "tokens": {
+                "cache_read": 456960,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 77993,
+                "output": 68247,
+                "reasoning": 66508
+              }
+            },
+            "prompt_tokens": 534953,
+            "prompt_tokens_details": {
+              "cached_tokens": 456960
+            },
+            "total_tokens": 603200
+          }
+        }
+      },
+      "outcome_counts": {
+        "win": 4
+      },
+      "request_count": 21,
+      "tool_calls": {
+        "act": 17,
+        "card_info": 17,
+        "view_board": 1,
+        "view_decklist": 1,
+        "view_history": 1,
+        "view_rules": 2
+      },
+      "usage": {
+        "completion_tokens": 70687,
+        "completion_tokens_details": {
+          "reasoning_tokens": 67980
+        },
+        "cost": 0,
+        "opencode": {
+          "allowance": 0.07170091,
+          "list_cost": 0.11950153000000002,
+          "tokens": {
+            "cache_read": 1232768,
+            "cache_write_1h": 0,
+            "cache_write_5m": 0,
+            "input": 90935,
+            "output": 70687,
+            "reasoning": 67980
+          }
+        },
+        "prompt_tokens": 1323703,
+        "prompt_tokens_details": {
+          "cached_tokens": 1232768
+        },
+        "total_tokens": 1394390
+      },
+      "world_count": 4
+    },
+    "h07": {
+      "all_won": true,
+      "branches": {
+        "w000": {
+          "calls": 11,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 7,
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 6
+          },
+          "trace": "h07-w000.jsonl",
+          "usage": {
+            "completion_tokens": 33667,
+            "completion_tokens_details": {
+              "reasoning_tokens": 32208
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.03324476,
+              "list_cost": 0.055407939999999996,
+              "tokens": {
+                "cache_read": 253056,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 44964,
+                "output": 33667,
+                "reasoning": 32208
+              }
+            },
+            "prompt_tokens": 298020,
+            "prompt_tokens_details": {
+              "cached_tokens": 253056
+            },
+            "total_tokens": 331687
+          }
+        },
+        "w001": {
+          "calls": 11,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 7,
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 6
+          },
+          "trace": "h07-w001.jsonl",
+          "usage": {
+            "completion_tokens": 33525,
+            "completion_tokens_details": {
+              "reasoning_tokens": 32015
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.03117084,
+              "list_cost": 0.05195141,
+              "tokens": {
+                "cache_read": 268416,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 33703,
+                "output": 33525,
+                "reasoning": 32015
+              }
+            },
+            "prompt_tokens": 302119,
+            "prompt_tokens_details": {
+              "cached_tokens": 268416
+            },
+            "total_tokens": 335644
+          }
+        }
+      },
+      "outcome_counts": {
+        "win": 2
+      },
+      "request_count": 17,
+      "tool_calls": {
+        "act": 13,
+        "card_info": 14,
+        "view_board": 1,
+        "view_decklist": 1,
+        "view_history": 1,
+        "view_rules": 6
+      },
+      "usage": {
+        "completion_tokens": 35006,
+        "completion_tokens_details": {
+          "reasoning_tokens": 33039
+        },
+        "cost": 0,
+        "opencode": {
+          "allowance": 0.03647275,
+          "list_cost": 0.06078793,
+          "tokens": {
+            "cache_read": 504320,
+            "cache_write_1h": 0,
+            "cache_write_5m": 0,
+            "input": 52516,
+            "output": 35006,
+            "reasoning": 33039
+          }
+        },
+        "prompt_tokens": 556836,
+        "prompt_tokens_details": {
+          "cached_tokens": 504320
+        },
+        "total_tokens": 591842
+      },
+      "world_count": 2
+    },
+    "h08": {
+      "all_won": true,
+      "branches": {
+        "w000": {
+          "calls": 12,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 7,
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 6
+          },
+          "trace": "h08-w000.jsonl",
+          "usage": {
+            "completion_tokens": 43898,
+            "completion_tokens_details": {
+              "reasoning_tokens": 42310
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.042953530000000004,
+              "list_cost": 0.07158924,
+              "tokens": {
+                "cache_read": 338688,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 56265,
+                "output": 43898,
+                "reasoning": 42310
+              }
+            },
+            "prompt_tokens": 394953,
+            "prompt_tokens_details": {
+              "cached_tokens": 338688
+            },
+            "total_tokens": 438851
+          }
+        },
+        "w001": {
+          "calls": 11,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 6,
+            "card_info": 14,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 6
+          },
+          "trace": "h08-w001.jsonl",
+          "usage": {
+            "completion_tokens": 43651,
+            "completion_tokens_details": {
+              "reasoning_tokens": 42112
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.04229668,
+              "list_cost": 0.07049448000000001,
+              "tokens": {
+                "cache_read": 284928,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 54679,
+                "output": 43651,
+                "reasoning": 42112
+              }
+            },
+            "prompt_tokens": 339607,
+            "prompt_tokens_details": {
+              "cached_tokens": 284928
+            },
+            "total_tokens": 383258
+          }
+        }
+      },
+      "outcome_counts": {
+        "win": 2
+      },
+      "request_count": 13,
+      "tool_calls": {
+        "act": 8,
+        "card_info": 14,
+        "view_board": 1,
+        "view_decklist": 1,
+        "view_history": 1,
+        "view_rules": 6
+      },
+      "usage": {
+        "completion_tokens": 44285,
+        "completion_tokens_details": {
+          "reasoning_tokens": 42560
+        },
+        "cost": 0,
+        "opencode": {
+          "allowance": 0.043509610000000004,
+          "list_cost": 0.07251604,
+          "tokens": {
+            "cache_read": 392704,
+            "cache_write_1h": 0,
+            "cache_write_5m": 0,
+            "input": 56726,
+            "output": 44285,
+            "reasoning": 42560
+          }
+        },
+        "prompt_tokens": 449430,
+        "prompt_tokens_details": {
+          "cached_tokens": 392704
+        },
+        "total_tokens": 493715
+      },
+      "world_count": 2
+    },
+    "h09": {
+      "all_won": true,
+      "branches": {
+        "w000": {
+          "calls": 10,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 7,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 5
+          },
+          "trace": "h09-w000.jsonl",
+          "usage": {
+            "completion_tokens": 52482,
+            "completion_tokens_details": {
+              "reasoning_tokens": 50781
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05000088,
+              "list_cost": 0.08333477000000002,
+              "tokens": {
+                "cache_read": 337280,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 61109,
+                "output": 52482,
+                "reasoning": 50781
+              }
+            },
+            "prompt_tokens": 398389,
+            "prompt_tokens_details": {
+              "cached_tokens": 337280
+            },
+            "total_tokens": 450871
+          }
+        },
+        "w001": {
+          "calls": 10,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 7,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 5
+          },
+          "trace": "h09-w001.jsonl",
+          "usage": {
+            "completion_tokens": 53521,
+            "completion_tokens_details": {
+              "reasoning_tokens": 51813
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05063607,
+              "list_cost": 0.08439341000000002,
+              "tokens": {
+                "cache_read": 337920,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 60469,
+                "output": 53521,
+                "reasoning": 51813
+              }
+            },
+            "prompt_tokens": 398389,
+            "prompt_tokens_details": {
+              "cached_tokens": 337920
+            },
+            "total_tokens": 451910
+          }
+        },
+        "w002": {
+          "calls": 11,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 8,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 5
+          },
+          "trace": "h09-w002.jsonl",
+          "usage": {
+            "completion_tokens": 54016,
+            "completion_tokens_details": {
+              "reasoning_tokens": 52221
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.05147467,
+              "list_cost": 0.08579107000000002,
+              "tokens": {
+                "cache_read": 398464,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 61937,
+                "output": 54016,
+                "reasoning": 52221
+              }
+            },
+            "prompt_tokens": 460401,
+            "prompt_tokens_details": {
+              "cached_tokens": 398464
+            },
+            "total_tokens": 514417
+          }
+        },
+        "w003": {
+          "calls": 10,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 7,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 5
+          },
+          "trace": "h09-w003.jsonl",
+          "usage": {
+            "completion_tokens": 51111,
+            "completion_tokens_details": {
+              "reasoning_tokens": 49375
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.04893586,
+              "list_cost": 0.08155974000000002,
+              "tokens": {
+                "cache_read": 337792,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 60666,
+                "output": 51111,
+                "reasoning": 49375
+              }
+            },
+            "prompt_tokens": 398458,
+            "prompt_tokens_details": {
+              "cached_tokens": 337792
+            },
+            "total_tokens": 449569
+          }
+        },
+        "w004": {
+          "calls": 10,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 7,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 5
+          },
+          "trace": "h09-w004.jsonl",
+          "usage": {
+            "completion_tokens": 50658,
+            "completion_tokens_details": {
+              "reasoning_tokens": 48967
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.04856455,
+              "list_cost": 0.08094088000000002,
+              "tokens": {
+                "cache_read": 338048,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 60410,
+                "output": 50658,
+                "reasoning": 48967
+              }
+            },
+            "prompt_tokens": 398458,
+            "prompt_tokens_details": {
+              "cached_tokens": 338048
+            },
+            "total_tokens": 449116
+          }
+        },
+        "w005": {
+          "calls": 11,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 8,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 5
+          },
+          "trace": "h09-w005.jsonl",
+          "usage": {
+            "completion_tokens": 50959,
+            "completion_tokens_details": {
+              "reasoning_tokens": 49214
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.04930199,
+              "list_cost": 0.08216994000000001,
+              "tokens": {
+                "cache_read": 398592,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 62092,
+                "output": 50959,
+                "reasoning": 49214
+              }
+            },
+            "prompt_tokens": 460684,
+            "prompt_tokens_details": {
+              "cached_tokens": 398592
+            },
+            "total_tokens": 511643
+          }
+        }
+      },
+      "outcome_counts": {
+        "win": 6
+      },
+      "request_count": 17,
+      "tool_calls": {
+        "act": 14,
+        "card_info": 17,
+        "view_board": 1,
+        "view_decklist": 1,
+        "view_history": 1,
+        "view_rules": 5
+      },
+      "usage": {
+        "completion_tokens": 63217,
+        "completion_tokens_details": {
+          "reasoning_tokens": 60671
+        },
+        "cost": 0,
+        "opencode": {
+          "allowance": 0.06029266999999999,
+          "list_cost": 0.10048771000000004,
+          "tokens": {
+            "cache_read": 758656,
+            "cache_write_1h": 0,
+            "cache_write_5m": 0,
+            "input": 66918,
+            "output": 63217,
+            "reasoning": 60671
+          }
+        },
+        "prompt_tokens": 825574,
+        "prompt_tokens_details": {
+          "cached_tokens": 758656
+        },
+        "total_tokens": 888791
+      },
+      "world_count": 6
+    }
+  },
+  "version": 1
+}
