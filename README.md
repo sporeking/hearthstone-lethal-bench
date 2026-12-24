@@ -22,6 +22,18 @@
 | `h08` | 法师 vs 法师 | 2 | 6–7 | 1 | **双在场奥秘**（`Counterspell` + `Explosive Runes`/`Null Ward`）+ 历史亡语入场序防致命疲劳 + `Defile` 后置 `Phase Anchor` |
 | `h09` | 法师 vs 法师 | 6 | 8–10 | 7 | **全 6 张防背题自定义沙盒卡起手** + 17 张卡组手推 3 残牌（3 排列）× 双奥秘（`Explosive Runes` vs `Null Ward`）+ `Mirror Shard` 复制麻风侏儒 |
 
+## 可选题组 · [历史推理十题](history/README.md)
+
+[HX01–HX10](history/README.md) 包含 **10 道题、39 份公开历史、117 条路径**。同一题的初始盘面和本回合反馈一致，改变此前回合的记录，检验 Agent 能否根据证据调整策略。例如 [HX07](history/HX07.md) 中，抽到火球术可以直接获胜，抽到沉默则需要回查两只自爆绵羊的入场顺序。
+
+```bash
+python3 player.py HX07
+python3 verifier.py --history
+python3 -m unittest test_history -v
+```
+
+运行模型时通过 `run.py --puzzles` 显式选择 HX 题号。[题目索引、完整命令与评分方法](history/README.md) 包含逐题的历史遮蔽结果。默认运行、原版证书和已有基线仍覆盖 h01–h09 共 9 题、34 个隐藏世界。
+
 ## 工具接口（`player.py`）
 
 1. `view_board()`：查看当前场面（含站位 `pos`、不含隐藏 `play_order`/`deck`/`secrets`）、手牌与精确 `legal_moves`。
