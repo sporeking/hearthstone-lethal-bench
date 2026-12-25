@@ -1,6 +1,7 @@
 """Puzzle invariants, public-information policy validation and negative controls."""
 from __future__ import annotations
 
+import argparse
 from collections import Counter
 from dataclasses import asdict, fields, replace
 import json
@@ -9,7 +10,8 @@ import sys
 
 from engine import Game, RULES, _CARDS, board, legal_moves, step
 from player import READ_ONLY_TOOLS, execute_tool
-from puzzles import PUZZLE_IDS, branch_ids, get_puzzle, make_game
+from puzzles import HISTORY_IDS, PUZZLE_IDS, branch_ids, get_puzzle, make_game
+from history.validation import blind_value, compatible_orders
 
 
 class VerificationError(ValueError):
@@ -746,10 +748,36 @@ def _history_controls(puzzle, worlds, controls):
     return result
 
 
+def _history_groups(worlds):
+    """Only prior turns may differ across HX groups. Check each group independently."""
+    groups = {}
+    public = set()
+    for g in worlds:
+        turns = [e['turn'] for e in g.history]
+        require(turns and turns == sorted(turns) and turns[-1] <= g.turn, 'Invalid history timeline.')
+        events = Counter(e['type'] for e in g.history)
+        require(events['secret_play'] - events['secret'] == len(g.secrets), 'Invalid active secret count.')
+        prior = tuple(e for e in g.history if e['turn'] < g.turn)
+        groups.setdefault(canonical(prior), []).append(g)
+        masked = replace(g, history=g.history[len(prior):])
+        public.add(canonical(public_observation(masked)))
+    require(len(public) == 1, 'Observations differ outside previous turns.')
+    require(len(groups) > 1, 'Expected multiple public histories.')
+    for group in groups.values():
+        first = group[0]
+        require(all(replace(g, deck=first.deck, secrets=first.secrets) == first for g in group),
+                'Unexpected hidden variation within one history.')
+        require({(g.deck, g.secrets) for g in group} == compatible_orders(first),
+                'Missing or incompatible hidden order.')
+    return list(groups.values())
+
+
 def verify_puzzle(pid):
     p = get_puzzle(pid)
     worlds = [make_game(pid, b) for b in branch_ids(pid)]
-    verify_initial(p, worlds)
+    groups = _history_groups(worlds) if pid in HISTORY_IDS else [worlds]
+    for group in groups:
+        verify_initial(p, group)
     decisions = {}
     traces = []
     forks = {}
@@ -763,7 +791,11 @@ def verify_puzzle(pid):
             prefix += (move,)
     controls = p.negative_controls
     results = {}
-    if callable(controls):
+    if pid in HISTORY_IDS:
+        value = blind_value(groups)
+        require(value < 1, 'An adaptive strategy wins without previous turns.')
+        results['history_required'] = {'passed': True, 'histories': len(groups), 'blind_win': str(value)}
+    elif callable(controls):
         results = controls(p, worlds)
         require(isinstance(results, dict) and bool(results) and all(v is True or isinstance(v, dict) and v.get('passed') is True for v in results.values()), 'Negative controls hook failed.')
     else:
@@ -780,9 +812,11 @@ def verify_puzzle(pid):
             'root_legal_move_count': len(legal_moves(worlds[0])), 'negative_controls': results}
 
 
-def verify_all():
+def verify_all(puzzle_ids=None):
+    if puzzle_ids is None:
+        puzzle_ids = PUZZLE_IDS
     results = {}
-    for pid in PUZZLE_IDS:
+    for pid in puzzle_ids:
         if os.environ.get('CALIBRATION_PROGRESS') == '1':
             print(f'Verifying {pid}', file=sys.stderr, flush=True)
         try:
@@ -792,11 +826,14 @@ def verify_all():
     return {'passed': all(p['passed'] for p in results.values()), 'puzzles': results}
 
 
-def main():
-    certificate = verify_all()
+def main(argv=()):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--history', action='store_true', help='Verify just the optional HX suite.')
+    args = parser.parse_args(argv)
+    certificate = verify_all(HISTORY_IDS if args.history else PUZZLE_IDS)
     print(json.dumps(certificate, indent=2, sort_keys=True))
     return 0 if certificate['passed'] else 1
 
 
 if __name__ == '__main__':
-    raise SystemExit(main())
+    raise SystemExit(main(sys.argv[1:]))

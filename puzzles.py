@@ -7,6 +7,7 @@ from itertools import permutations
 from typing import Callable
 
 from engine import Game, HandCard, make_minion, normalize
+import history
 
 
 @dataclass(frozen=True)
@@ -932,3 +933,10 @@ _H09 = Puzzle(
 
 PUZZLES.update({p.id: p for p in (_H01, _H02, _H03, _H04, _H05, _H06, _H07, _H08, _H09)})
 PUZZLE_IDS = ('h01', 'h02', 'h03', 'h04', 'h05', 'h06', 'h07', 'h08', 'h09')
+
+# Explicit selection only. Keep the original certificate and baseline denominator.
+HISTORY_IDS = tuple(history.CASES)
+for _pid, (_checkpoints, _policy) in history.CASES.items():
+    _worlds = tuple(history.fixtures.worlds(_checkpoints()))
+    PUZZLES[_pid] = Puzzle(_pid, history.BRIEFING, _worlds, _policy,
+                           starting_deck=_worlds[0].starting_deck, secret_pool=_worlds[0].secret_pool)
